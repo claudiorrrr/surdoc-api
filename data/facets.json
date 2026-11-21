@@ -3,12 +3,12 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26736
+      "count": 26742
     },
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6128
+      "count": 6127
     },
     {
       "id": "9",
@@ -68,7 +68,7 @@
     {
       "id": "8",
       "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-      "count": 1632
+      "count": 1633
     },
     {
       "id": "12",
@@ -230,17 +230,17 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 20876
+      "count": 20877
     },
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14125
+      "count": 14124
     },
     {
       "id": "567",
       "label": "Libros y Documentos",
-      "count": 8742
+      "count": 8748
     },
     {
       "id": "560",
@@ -362,7 +362,7 @@
     {
       "id": "7733",
       "label": "Editorial Lord Cochrane",
-      "count": 105
+      "count": 107
     },
     {
       "id": "12925",
@@ -377,7 +377,7 @@
     {
       "id": "6556",
       "label": "Editorial Zig-Zag",
-      "count": 307
+      "count": 311
     },
     {
       "id": "7823",
@@ -459,7 +459,7 @@
     {
       "id": "12824",
       "label": "Carlos  Fernández",
-      "count": 97
+      "count": 99
     },
     {
       "id": "5576",
@@ -479,7 +479,7 @@
     {
       "id": "12825",
       "label": "Eduardo  Armstrong",
-      "count": 97
+      "count": 99
     },
     {
       "id": "3182",
@@ -604,7 +604,7 @@
     {
       "id": "1945",
       "label": "Nemesio Antúnez",
-      "count": 128
+      "count": 127
     },
     {
       "id": "5569",
@@ -679,7 +679,7 @@
     {
       "id": "12826",
       "label": "Themo  Lobos",
-      "count": 101
+      "count": 103
     },
     {
       "id": "1960",
@@ -741,7 +741,7 @@
     {
       "id": "8425",
       "label": "Cartón",
-      "count": 2315
+      "count": 2321
     },
     {
       "id": "8360",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14519
+      "count": 14525
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5279
+      "count": 5280
     },
     {
       "id": "8334",
@@ -926,7 +926,7 @@
     {
       "id": "8346",
       "label": "Tinta",
-      "count": 6880
+      "count": 6885
     },
     {
       "id": "8351",
@@ -1068,7 +1068,7 @@
     {
       "id": "12455",
       "label": "Encuadernación",
-      "count": 1584
+      "count": 1590
     },
     {
       "id": "12377",
@@ -1123,7 +1123,7 @@
     {
       "id": "12459",
       "label": "Forrado",
-      "count": 185
+      "count": 187
     },
     {
       "id": "12417",
@@ -1163,7 +1163,7 @@
     {
       "id": "12363",
       "label": "Impresión (técnica gráfica)",
-      "count": 4517
+      "count": 4523
     },
     {
       "id": "12385",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80600
+      "count": 80606
     },
     {
       "id": "stolen",
