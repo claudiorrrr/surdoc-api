@@ -111,14 +111,14 @@
       "count": 768
     },
     {
-      "id": "10",
-      "label": "Museo Nacional Benjamín Vicuña Mackenna",
+      "id": "105",
+      "label": "Museo Andino",
       "count": 731
     },
     {
-      "id": "105",
-      "label": "Museo Andino",
-      "count": 730
+      "id": "10",
+      "label": "Museo Nacional Benjamín Vicuña Mackenna",
+      "count": 731
     },
     {
       "id": "15",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 20877
+      "count": 20878
     },
     {
       "id": "555",
@@ -1208,7 +1208,7 @@
     {
       "id": "12338",
       "label": "Modelado de cerámica",
-      "count": 4392
+      "count": 4394
     },
     {
       "id": "12368",
@@ -1278,7 +1278,7 @@
     {
       "id": "12350",
       "label": "Pulido",
-      "count": 3167
+      "count": 3168
     },
     {
       "id": "12388",
@@ -1425,7 +1425,7 @@
     {
       "id": "474",
       "label": "Cultura Arica: Fase Gentilar",
-      "count": 71
+      "count": 72
     },
     {
       "id": "504",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80606
+      "count": 80607
     },
     {
       "id": "stolen",
