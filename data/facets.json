@@ -8,7 +8,7 @@
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6128
+      "count": 6130
     },
     {
       "id": "9",
@@ -23,12 +23,12 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3663
+      "count": 3666
     },
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3426
+      "count": 3424
     },
     {
       "id": "11",
@@ -103,7 +103,7 @@
     {
       "id": "19",
       "label": "Museo Regional de Atacama",
-      "count": 892
+      "count": 908
     },
     {
       "id": "13",
@@ -230,12 +230,12 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 20878
+      "count": 20892
     },
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14125
+      "count": 14127
     },
     {
       "id": "567",
@@ -250,7 +250,7 @@
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5955
+      "count": 5958
     },
     {
       "id": "558",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4768
+      "count": 4766
     },
     {
       "id": "557",
@@ -295,7 +295,7 @@
     {
       "id": "554",
       "label": "Otros",
-      "count": 592
+      "count": 594
     },
     {
       "id": "569",
@@ -876,7 +876,7 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14525
+      "count": 14526
     },
     {
       "id": "8336",
@@ -886,7 +886,7 @@
     {
       "id": "8334",
       "label": "Pintura al óleo",
-      "count": 3104
+      "count": 3106
     },
     {
       "id": "8387",
@@ -911,7 +911,7 @@
     {
       "id": "8563",
       "label": "Sílice",
-      "count": 1414
+      "count": 1416
     },
     {
       "id": "8335",
@@ -1023,7 +1023,7 @@
     {
       "id": "12351",
       "label": "Collage",
-      "count": 90
+      "count": 91
     },
     {
       "id": "12405",
@@ -1248,12 +1248,12 @@
     {
       "id": "12378",
       "label": "Pintura",
-      "count": 1338
+      "count": 1339
     },
     {
       "id": "12414",
       "label": "Pintura al óleo",
-      "count": 1448
+      "count": 1449
     },
     {
       "id": "12475",
@@ -1308,7 +1308,7 @@
     {
       "id": "12420",
       "label": "Tallado",
-      "count": 8378
+      "count": 8380
     },
     {
       "id": "12383",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80624
+      "count": 80643
     },
     {
       "id": "stolen",
