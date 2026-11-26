@@ -2,7 +2,7 @@
   {
     "id": "4",
     "label": "Museo Histórico Nacional",
-    "count": 26758
+    "count": 26763
   },
   {
     "id": "3",
@@ -22,12 +22,12 @@
   {
     "id": "16",
     "label": "Museo Regional de Magallanes",
-    "count": 3666
+    "count": 3670
   },
   {
     "id": "23",
     "label": "Museo de Artes Decorativas",
-    "count": 3424
+    "count": 3403
   },
   {
     "id": "11",
@@ -95,14 +95,14 @@
     "count": 1252
   },
   {
+    "id": "19",
+    "label": "Museo Regional de Atacama",
+    "count": 923
+  },
+  {
     "id": "21",
     "label": "Museo Regional de Ancud",
     "count": 920
-  },
-  {
-    "id": "19",
-    "label": "Museo Regional de Atacama",
-    "count": 908
   },
   {
     "id": "13",
@@ -112,7 +112,7 @@
   {
     "id": "105",
     "label": "Museo Andino",
-    "count": 731
+    "count": 734
   },
   {
     "id": "10",

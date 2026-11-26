@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26758
+      "count": 26763
     },
     {
       "id": "3",
@@ -23,12 +23,12 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3666
+      "count": 3670
     },
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3424
+      "count": 3403
     },
     {
       "id": "11",
@@ -96,14 +96,14 @@
       "count": 1252
     },
     {
+      "id": "19",
+      "label": "Museo Regional de Atacama",
+      "count": 923
+    },
+    {
       "id": "21",
       "label": "Museo Regional de Ancud",
       "count": 920
-    },
-    {
-      "id": "19",
-      "label": "Museo Regional de Atacama",
-      "count": 908
     },
     {
       "id": "13",
@@ -113,7 +113,7 @@
     {
       "id": "105",
       "label": "Museo Andino",
-      "count": 731
+      "count": 734
     },
     {
       "id": "10",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 20892
+      "count": 20910
     },
     {
       "id": "555",
@@ -245,12 +245,12 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7538
+      "count": 7543
     },
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5958
+      "count": 5962
     },
     {
       "id": "558",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4766
+      "count": 4745
     },
     {
       "id": "557",
@@ -387,7 +387,7 @@
     {
       "id": "6456",
       "label": "Fábrica de Cerámica de Lota",
-      "count": 385
+      "count": 364
     },
     {
       "id": "6450",
@@ -474,7 +474,7 @@
     {
       "id": "1553",
       "label": "Desconocido/a",
-      "count": 4866
+      "count": 4865
     },
     {
       "id": "12825",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5376
+      "count": 5356
     },
     {
       "id": "8352",
@@ -781,7 +781,7 @@
     {
       "id": "8373",
       "label": "Esmalte",
-      "count": 614
+      "count": 593
     },
     {
       "id": "8359",
@@ -891,7 +891,7 @@
     {
       "id": "8387",
       "label": "Plástico",
-      "count": 649
+      "count": 648
     },
     {
       "id": "8337",
@@ -1003,7 +1003,7 @@
     {
       "id": "12442",
       "label": "Calcomanía",
-      "count": 56
+      "count": 55
     },
     {
       "id": "12384",
@@ -1098,12 +1098,12 @@
     {
       "id": "12397",
       "label": "Esmaltado",
-      "count": 582
+      "count": 581
     },
     {
       "id": "12477",
       "label": "Esmaltado por inmersión",
-      "count": 254
+      "count": 239
     },
     {
       "id": "12409",
@@ -1208,7 +1208,7 @@
     {
       "id": "12338",
       "label": "Modelado de cerámica",
-      "count": 4394
+      "count": 4396
     },
     {
       "id": "12368",
@@ -1218,7 +1218,7 @@
     {
       "id": "12470",
       "label": "Moldeo en barbotina",
-      "count": 623
+      "count": 602
     },
     {
       "id": "12418",
@@ -1243,7 +1243,7 @@
     {
       "id": "12474",
       "label": "Pintado a mano",
-      "count": 770
+      "count": 760
     },
     {
       "id": "12378",
@@ -1258,7 +1258,7 @@
     {
       "id": "12475",
       "label": "Pintura por escurrimiento",
-      "count": 111
+      "count": 103
     },
     {
       "id": "12398",
@@ -1278,7 +1278,7 @@
     {
       "id": "12350",
       "label": "Pulido",
-      "count": 3168
+      "count": 3170
     },
     {
       "id": "12388",
@@ -1360,7 +1360,7 @@
     {
       "id": "14425",
       "label": "Arica",
-      "count": 146
+      "count": 147
     },
     {
       "id": "6378",
@@ -1425,7 +1425,7 @@
     {
       "id": "474",
       "label": "Cultura Arica: Fase Gentilar",
-      "count": 72
+      "count": 73
     },
     {
       "id": "504",
@@ -1485,7 +1485,7 @@
     {
       "id": "6387",
       "label": "Mapuche",
-      "count": 1044
+      "count": 1045
     },
     {
       "id": "6393",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80643
+      "count": 80648
     },
     {
       "id": "stolen",
