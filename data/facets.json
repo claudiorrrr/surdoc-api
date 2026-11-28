@@ -3,17 +3,17 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26779
+      "count": 26790
     },
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6127
+      "count": 6126
     },
     {
       "id": "9",
       "label": "Museo Arqueológico de La Serena",
-      "count": 4304
+      "count": 4298
     },
     {
       "id": "5",
@@ -23,7 +23,7 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3670
+      "count": 3672
     },
     {
       "id": "23",
@@ -68,7 +68,7 @@
     {
       "id": "8",
       "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-      "count": 1633
+      "count": 1634
     },
     {
       "id": "12",
@@ -113,7 +113,7 @@
     {
       "id": "105",
       "label": "Museo Andino",
-      "count": 734
+      "count": 735
     },
     {
       "id": "10",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 20910
+      "count": 20905
     },
     {
       "id": "555",
@@ -245,12 +245,12 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7559
+      "count": 7570
     },
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5962
+      "count": 5964
     },
     {
       "id": "558",
@@ -701,7 +701,7 @@
     {
       "id": "8390",
       "label": "Acrílico",
-      "count": 214
+      "count": 215
     },
     {
       "id": "8341",
@@ -731,7 +731,7 @@
     {
       "id": "8405",
       "label": "Basalto",
-      "count": 265
+      "count": 266
     },
     {
       "id": "8343",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14525
+      "count": 14523
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5280
+      "count": 5274
     },
     {
       "id": "8334",
@@ -1278,7 +1278,7 @@
     {
       "id": "12350",
       "label": "Pulido",
-      "count": 3170
+      "count": 3167
     },
     {
       "id": "12388",
@@ -1293,7 +1293,7 @@
     {
       "id": "12353",
       "label": "Serigrafía",
-      "count": 245
+      "count": 244
     },
     {
       "id": "12381",
@@ -1308,7 +1308,7 @@
     {
       "id": "12420",
       "label": "Tallado",
-      "count": 8380
+      "count": 8377
     },
     {
       "id": "12383",
@@ -1425,7 +1425,7 @@
     {
       "id": "474",
       "label": "Cultura Arica: Fase Gentilar",
-      "count": 73
+      "count": 74
     },
     {
       "id": "504",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80661
+      "count": 80669
     },
     {
       "id": "stolen",
