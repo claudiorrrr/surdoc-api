@@ -3,12 +3,12 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26790
+      "count": 26807
     },
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6126
+      "count": 6128
     },
     {
       "id": "9",
@@ -98,7 +98,7 @@
     {
       "id": "19",
       "label": "Museo Regional de Atacama",
-      "count": 923
+      "count": 938
     },
     {
       "id": "21",
@@ -113,7 +113,7 @@
     {
       "id": "105",
       "label": "Museo Andino",
-      "count": 735
+      "count": 738
     },
     {
       "id": "10",
@@ -230,12 +230,12 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 20906
+      "count": 20920
     },
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14123
+      "count": 14125
     },
     {
       "id": "567",
@@ -245,7 +245,7 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7570
+      "count": 7587
     },
     {
       "id": "561",
@@ -270,7 +270,7 @@
     {
       "id": "552",
       "label": "Textil, Vestuario y Adornos",
-      "count": 3163
+      "count": 3167
     },
     {
       "id": "563",
@@ -332,7 +332,7 @@
     {
       "id": "7217",
       "label": "Casa de Moneda de Chile",
-      "count": 149
+      "count": 150
     },
     {
       "id": "6498",
@@ -499,7 +499,7 @@
     {
       "id": "5570",
       "label": "Ernest Paulin Tasset",
-      "count": 121
+      "count": 122
     },
     {
       "id": "2199",
@@ -861,7 +861,7 @@
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3883
+      "count": 3884
     },
     {
       "id": "8529",
@@ -886,7 +886,7 @@
     {
       "id": "8334",
       "label": "Pintura al óleo",
-      "count": 3106
+      "count": 3107
     },
     {
       "id": "8387",
@@ -916,7 +916,7 @@
     {
       "id": "8335",
       "label": "Tela",
-      "count": 4126
+      "count": 4127
     },
     {
       "id": "8449",
@@ -953,7 +953,7 @@
     {
       "id": "12366",
       "label": "Acuñación",
-      "count": 2705
+      "count": 2706
     },
     {
       "id": "12356",
@@ -1253,7 +1253,7 @@
     {
       "id": "12414",
       "label": "Pintura al óleo",
-      "count": 1449
+      "count": 1450
     },
     {
       "id": "12475",
@@ -1425,7 +1425,7 @@
     {
       "id": "474",
       "label": "Cultura Arica: Fase Gentilar",
-      "count": 74
+      "count": 75
     },
     {
       "id": "504",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80670
+      "count": 80707
     },
     {
       "id": "stolen",
