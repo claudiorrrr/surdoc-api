@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26846
+      "count": 26888
     },
     {
       "id": "3",
@@ -68,7 +68,7 @@
     {
       "id": "8",
       "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-      "count": 1639
+      "count": 1642
     },
     {
       "id": "12",
@@ -98,7 +98,7 @@
     {
       "id": "19",
       "label": "Museo Regional de Atacama",
-      "count": 1001
+      "count": 1036
     },
     {
       "id": "21",
@@ -113,7 +113,7 @@
     {
       "id": "105",
       "label": "Museo Andino",
-      "count": 741
+      "count": 744
     },
     {
       "id": "10",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 20990
+      "count": 21026
     },
     {
       "id": "555",
@@ -245,7 +245,7 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7626
+      "count": 7668
     },
     {
       "id": "561",
@@ -255,7 +255,7 @@
     {
       "id": "558",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 5267
+      "count": 5272
     },
     {
       "id": "556",
@@ -881,7 +881,7 @@
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5279
+      "count": 5282
     },
     {
       "id": "8334",
@@ -968,7 +968,7 @@
     {
       "id": "12447",
       "label": "Alisado",
-      "count": 1128
+      "count": 1129
     },
     {
       "id": "12400",
@@ -1208,7 +1208,7 @@
     {
       "id": "12338",
       "label": "Modelado de cerámica",
-      "count": 4400
+      "count": 4402
     },
     {
       "id": "12368",
@@ -1278,7 +1278,7 @@
     {
       "id": "12350",
       "label": "Pulido",
-      "count": 3169
+      "count": 3170
     },
     {
       "id": "12388",
@@ -1425,12 +1425,12 @@
     {
       "id": "474",
       "label": "Cultura Arica: Fase Gentilar",
-      "count": 77
+      "count": 78
     },
     {
       "id": "504",
       "label": "Cultura Arica: Fase San Miguel",
-      "count": 160
+      "count": 162
     },
     {
       "id": "479",
@@ -1485,7 +1485,7 @@
     {
       "id": "6387",
       "label": "Mapuche",
-      "count": 1045
+      "count": 1046
     },
     {
       "id": "6393",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80817
+      "count": 80900
     },
     {
       "id": "stolen",
