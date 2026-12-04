@@ -3,17 +3,17 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26888
+      "count": 26897
     },
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6128
+      "count": 6129
     },
     {
       "id": "9",
       "label": "Museo Arqueológico de La Serena",
-      "count": 4299
+      "count": 4291
     },
     {
       "id": "5",
@@ -23,7 +23,7 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3672
+      "count": 3676
     },
     {
       "id": "23",
@@ -68,7 +68,7 @@
     {
       "id": "8",
       "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-      "count": 1642
+      "count": 1647
     },
     {
       "id": "12",
@@ -98,7 +98,7 @@
     {
       "id": "19",
       "label": "Museo Regional de Atacama",
-      "count": 1036
+      "count": 1052
     },
     {
       "id": "21",
@@ -113,7 +113,7 @@
     {
       "id": "105",
       "label": "Museo Andino",
-      "count": 744
+      "count": 748
     },
     {
       "id": "10",
@@ -230,12 +230,12 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21026
+      "count": 21041
     },
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14125
+      "count": 14126
     },
     {
       "id": "567",
@@ -245,22 +245,22 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7668
+      "count": 7678
     },
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5964
+      "count": 5968
     },
     {
       "id": "558",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 5272
+      "count": 5273
     },
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4745
+      "count": 4744
     },
     {
       "id": "557",
@@ -270,7 +270,7 @@
     {
       "id": "552",
       "label": "Textil, Vestuario y Adornos",
-      "count": 3168
+      "count": 3169
     },
     {
       "id": "563",
@@ -766,7 +766,7 @@
     {
       "id": "8532",
       "label": "Crin",
-      "count": 471
+      "count": 472
     },
     {
       "id": "8522",
@@ -826,7 +826,7 @@
     {
       "id": "8347",
       "label": "Hueso (material animal orgánico)",
-      "count": 2230
+      "count": 2222
     },
     {
       "id": "8533",
@@ -856,7 +856,7 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6181
+      "count": 6180
     },
     {
       "id": "8353",
@@ -881,7 +881,7 @@
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5282
+      "count": 5286
     },
     {
       "id": "8334",
@@ -936,14 +936,14 @@
     {
       "id": "8340",
       "label": "Yeso",
-      "count": 482
+      "count": 483
     }
   ],
   "technique": [
     {
       "id": "12456",
       "label": "Abrasión",
-      "count": 789
+      "count": 791
     },
     {
       "id": "12345",
@@ -968,7 +968,7 @@
     {
       "id": "12447",
       "label": "Alisado",
-      "count": 1129
+      "count": 1132
     },
     {
       "id": "12400",
@@ -1208,7 +1208,7 @@
     {
       "id": "12338",
       "label": "Modelado de cerámica",
-      "count": 4402
+      "count": 4406
     },
     {
       "id": "12368",
@@ -1233,7 +1233,7 @@
     {
       "id": "12410",
       "label": "Percusión",
-      "count": 89
+      "count": 88
     },
     {
       "id": "12428",
@@ -1268,7 +1268,7 @@
     {
       "id": "12360",
       "label": "Policromía",
-      "count": 591
+      "count": 592
     },
     {
       "id": "12453",
@@ -1278,7 +1278,7 @@
     {
       "id": "12350",
       "label": "Pulido",
-      "count": 3170
+      "count": 3171
     },
     {
       "id": "12388",
@@ -1308,7 +1308,7 @@
     {
       "id": "12420",
       "label": "Tallado",
-      "count": 8377
+      "count": 8379
     },
     {
       "id": "12383",
@@ -1323,7 +1323,7 @@
     {
       "id": "12343",
       "label": "Tejido",
-      "count": 1480
+      "count": 1481
     },
     {
       "id": "12429",
@@ -1348,7 +1348,7 @@
     {
       "id": "12380",
       "label": "Vaciado",
-      "count": 485
+      "count": 486
     },
     {
       "id": "12347",
@@ -1425,12 +1425,12 @@
     {
       "id": "474",
       "label": "Cultura Arica: Fase Gentilar",
-      "count": 78
+      "count": 79
     },
     {
       "id": "504",
       "label": "Cultura Arica: Fase San Miguel",
-      "count": 162
+      "count": 164
     },
     {
       "id": "479",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80900
+      "count": 80931
     },
     {
       "id": "stolen",
