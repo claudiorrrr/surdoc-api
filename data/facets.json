@@ -23,12 +23,12 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3676
+      "count": 3681
     },
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3403
+      "count": 3404
     },
     {
       "id": "11",
@@ -113,7 +113,7 @@
     {
       "id": "105",
       "label": "Museo Andino",
-      "count": 748
+      "count": 750
     },
     {
       "id": "10",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21041
+      "count": 21043
     },
     {
       "id": "555",
@@ -250,7 +250,7 @@
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5968
+      "count": 5973
     },
     {
       "id": "558",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4744
+      "count": 4745
     },
     {
       "id": "557",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 78
+      "count": 79
     },
     {
       "id": "6684",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5357
+      "count": 5358
     },
     {
       "id": "8352",
@@ -1218,7 +1218,7 @@
     {
       "id": "12470",
       "label": "Moldeo en barbotina",
-      "count": 602
+      "count": 603
     },
     {
       "id": "12418",
@@ -1430,7 +1430,7 @@
     {
       "id": "504",
       "label": "Cultura Arica: Fase San Miguel",
-      "count": 164
+      "count": 166
     },
     {
       "id": "479",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80931
+      "count": 80939
     },
     {
       "id": "stolen",
