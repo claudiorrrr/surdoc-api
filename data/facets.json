@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26897
+      "count": 26917
     },
     {
       "id": "3",
@@ -23,7 +23,7 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3681
+      "count": 3680
     },
     {
       "id": "23",
@@ -113,7 +113,7 @@
     {
       "id": "105",
       "label": "Museo Andino",
-      "count": 750
+      "count": 760
     },
     {
       "id": "10",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21043
+      "count": 21053
     },
     {
       "id": "555",
@@ -240,7 +240,7 @@
     {
       "id": "567",
       "label": "Libros y Documentos",
-      "count": 8748
+      "count": 8747
     },
     {
       "id": "560",
@@ -250,7 +250,7 @@
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5973
+      "count": 5993
     },
     {
       "id": "558",
@@ -663,7 +663,7 @@
     },
     {
       "id": "4722",
-      "label": "Seminario Conciliar de San Rafael de San Rafael",
+      "label": "Seminario Conciliar de San Rafael",
       "count": 84
     },
     {
@@ -711,7 +711,7 @@
     {
       "id": "8368",
       "label": "Algodón",
-      "count": 215
+      "count": 217
     },
     {
       "id": "8508",
@@ -771,12 +771,12 @@
     {
       "id": "8522",
       "label": "Cuarzo",
-      "count": 210
+      "count": 214
     },
     {
       "id": "8355",
       "label": "Cuero (material animal)",
-      "count": 1370
+      "count": 1373
     },
     {
       "id": "8373",
@@ -836,7 +836,7 @@
     {
       "id": "8447",
       "label": "Lana",
-      "count": 680
+      "count": 685
     },
     {
       "id": "8540",
@@ -856,7 +856,7 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6180
+      "count": 6184
     },
     {
       "id": "8353",
@@ -876,7 +876,7 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14523
+      "count": 14522
     },
     {
       "id": "8336",
@@ -906,7 +906,7 @@
     {
       "id": "8426",
       "label": "Seda",
-      "count": 411
+      "count": 413
     },
     {
       "id": "8563",
@@ -921,7 +921,7 @@
     {
       "id": "8449",
       "label": "Terciopelo",
-      "count": 215
+      "count": 216
     },
     {
       "id": "8346",
@@ -968,7 +968,7 @@
     {
       "id": "12447",
       "label": "Alisado",
-      "count": 1132
+      "count": 1137
     },
     {
       "id": "12400",
@@ -1208,7 +1208,7 @@
     {
       "id": "12338",
       "label": "Modelado de cerámica",
-      "count": 4406
+      "count": 4412
     },
     {
       "id": "12368",
@@ -1278,7 +1278,7 @@
     {
       "id": "12350",
       "label": "Pulido",
-      "count": 3171
+      "count": 3172
     },
     {
       "id": "12388",
@@ -1430,7 +1430,7 @@
     {
       "id": "504",
       "label": "Cultura Arica: Fase San Miguel",
-      "count": 166
+      "count": 170
     },
     {
       "id": "479",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80939
+      "count": 80966
     },
     {
       "id": "stolen",
