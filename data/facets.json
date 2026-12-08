@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26917
+      "count": 26919
     },
     {
       "id": "3",
@@ -98,7 +98,7 @@
     {
       "id": "19",
       "label": "Museo Regional de Atacama",
-      "count": 1052
+      "count": 1053
     },
     {
       "id": "21",
@@ -113,7 +113,7 @@
     {
       "id": "105",
       "label": "Museo Andino",
-      "count": 760
+      "count": 763
     },
     {
       "id": "10",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21053
+      "count": 21056
     },
     {
       "id": "555",
@@ -250,12 +250,12 @@
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5993
+      "count": 5995
     },
     {
       "id": "558",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 5273
+      "count": 5274
     },
     {
       "id": "556",
@@ -906,7 +906,7 @@
     {
       "id": "8426",
       "label": "Seda",
-      "count": 413
+      "count": 414
     },
     {
       "id": "8563",
@@ -968,7 +968,7 @@
     {
       "id": "12447",
       "label": "Alisado",
-      "count": 1137
+      "count": 1139
     },
     {
       "id": "12400",
@@ -1208,7 +1208,7 @@
     {
       "id": "12338",
       "label": "Modelado de cerámica",
-      "count": 4412
+      "count": 4415
     },
     {
       "id": "12368",
@@ -1278,7 +1278,7 @@
     {
       "id": "12350",
       "label": "Pulido",
-      "count": 3172
+      "count": 3173
     },
     {
       "id": "12388",
@@ -1425,12 +1425,12 @@
     {
       "id": "474",
       "label": "Cultura Arica: Fase Gentilar",
-      "count": 79
+      "count": 80
     },
     {
       "id": "504",
       "label": "Cultura Arica: Fase San Miguel",
-      "count": 170
+      "count": 172
     },
     {
       "id": "479",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80966
+      "count": 80972
     },
     {
       "id": "stolen",
