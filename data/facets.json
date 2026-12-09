@@ -8,7 +8,7 @@
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6129
+      "count": 6130
     },
     {
       "id": "9",
@@ -28,7 +28,7 @@
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3404
+      "count": 3414
     },
     {
       "id": "11",
@@ -68,7 +68,7 @@
     {
       "id": "8",
       "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-      "count": 1647
+      "count": 1648
     },
     {
       "id": "12",
@@ -235,7 +235,7 @@
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14126
+      "count": 14127
     },
     {
       "id": "567",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4745
+      "count": 4756
     },
     {
       "id": "557",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 79
+      "count": 83
     },
     {
       "id": "6684",
@@ -427,7 +427,7 @@
     {
       "id": "6899",
       "label": "Thomas",
-      "count": 53
+      "count": 54
     },
     {
       "id": "6875",
@@ -736,7 +736,7 @@
     {
       "id": "8343",
       "label": "Bronce",
-      "count": 1828
+      "count": 1829
     },
     {
       "id": "8425",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5358
+      "count": 5368
     },
     {
       "id": "8352",
@@ -916,7 +916,7 @@
     {
       "id": "8335",
       "label": "Tela",
-      "count": 4127
+      "count": 4126
     },
     {
       "id": "8449",
@@ -1133,7 +1133,7 @@
     {
       "id": "12465",
       "label": "Fundición",
-      "count": 2379
+      "count": 2380
     },
     {
       "id": "12464",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80972
+      "count": 80983
     },
     {
       "id": "stolen",
