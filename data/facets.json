@@ -8,7 +8,7 @@
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6130
+      "count": 6131
     },
     {
       "id": "9",
@@ -23,12 +23,12 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3680
+      "count": 3678
     },
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3414
+      "count": 3427
     },
     {
       "id": "11",
@@ -48,7 +48,7 @@
     {
       "id": "26",
       "label": "Museo Histórico Gabriel González Videla",
-      "count": 1856
+      "count": 1854
     },
     {
       "id": "18",
@@ -58,7 +58,7 @@
     {
       "id": "7",
       "label": "Museo Regional de La Araucanía de Temuco",
-      "count": 1748
+      "count": 1749
     },
     {
       "id": "14",
@@ -68,7 +68,7 @@
     {
       "id": "8",
       "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-      "count": 1648
+      "count": 1649
     },
     {
       "id": "12",
@@ -98,7 +98,7 @@
     {
       "id": "19",
       "label": "Museo Regional de Atacama",
-      "count": 1053
+      "count": 1055
     },
     {
       "id": "21",
@@ -230,22 +230,22 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21056
+      "count": 21058
     },
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14127
+      "count": 14128
     },
     {
       "id": "567",
       "label": "Libros y Documentos",
-      "count": 8747
+      "count": 8745
     },
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7678
+      "count": 7679
     },
     {
       "id": "561",
@@ -255,17 +255,17 @@
     {
       "id": "558",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 5274
+      "count": 5277
     },
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4756
+      "count": 4769
     },
     {
       "id": "557",
       "label": "Artes Populares y Artesanía",
-      "count": 3786
+      "count": 3784
     },
     {
       "id": "552",
@@ -280,7 +280,7 @@
     {
       "id": "559",
       "label": "Mobiliario",
-      "count": 1325
+      "count": 1323
     },
     {
       "id": "562",
@@ -352,7 +352,7 @@
     {
       "id": "14418",
       "label": "Cerámica RUA",
-      "count": 51
+      "count": 56
     },
     {
       "id": "6900",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 83
+      "count": 85
     },
     {
       "id": "6684",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5368
+      "count": 5381
     },
     {
       "id": "8352",
@@ -856,7 +856,7 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6184
+      "count": 6183
     },
     {
       "id": "8353",
@@ -886,7 +886,7 @@
     {
       "id": "8334",
       "label": "Pintura al óleo",
-      "count": 3107
+      "count": 3108
     },
     {
       "id": "8387",
@@ -896,7 +896,7 @@
     {
       "id": "8337",
       "label": "Plata",
-      "count": 2178
+      "count": 2179
     },
     {
       "id": "8398",
@@ -916,7 +916,7 @@
     {
       "id": "8335",
       "label": "Tela",
-      "count": 4126
+      "count": 4127
     },
     {
       "id": "8449",
@@ -953,7 +953,7 @@
     {
       "id": "12366",
       "label": "Acuñación",
-      "count": 2706
+      "count": 2707
     },
     {
       "id": "12356",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80983
+      "count": 80997
     },
     {
       "id": "stolen",

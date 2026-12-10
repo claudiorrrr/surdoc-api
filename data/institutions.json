@@ -7,7 +7,7 @@
   {
     "id": "3",
     "label": "Museo Nacional de Bellas Artes",
-    "count": 6130
+    "count": 6131
   },
   {
     "id": "9",
@@ -22,12 +22,12 @@
   {
     "id": "16",
     "label": "Museo Regional de Magallanes",
-    "count": 3680
+    "count": 3678
   },
   {
     "id": "23",
     "label": "Museo de Artes Decorativas",
-    "count": 3414
+    "count": 3427
   },
   {
     "id": "11",
@@ -47,7 +47,7 @@
   {
     "id": "26",
     "label": "Museo Histórico Gabriel González Videla",
-    "count": 1856
+    "count": 1854
   },
   {
     "id": "18",
@@ -57,7 +57,7 @@
   {
     "id": "7",
     "label": "Museo Regional de La Araucanía de Temuco",
-    "count": 1748
+    "count": 1749
   },
   {
     "id": "14",
@@ -67,7 +67,7 @@
   {
     "id": "8",
     "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-    "count": 1648
+    "count": 1649
   },
   {
     "id": "12",
@@ -97,7 +97,7 @@
   {
     "id": "19",
     "label": "Museo Regional de Atacama",
-    "count": 1053
+    "count": 1055
   },
   {
     "id": "21",
