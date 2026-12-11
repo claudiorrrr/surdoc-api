@@ -8,7 +8,7 @@
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6131
+      "count": 6133
     },
     {
       "id": "9",
@@ -28,7 +28,7 @@
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3427
+      "count": 3449
     },
     {
       "id": "11",
@@ -58,7 +58,7 @@
     {
       "id": "7",
       "label": "Museo Regional de La Araucanía de Temuco",
-      "count": 1749
+      "count": 1753
     },
     {
       "id": "14",
@@ -68,7 +68,7 @@
     {
       "id": "8",
       "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-      "count": 1649
+      "count": 1661
     },
     {
       "id": "12",
@@ -230,12 +230,12 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21058
+      "count": 21071
     },
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14128
+      "count": 14130
     },
     {
       "id": "567",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4769
+      "count": 4791
     },
     {
       "id": "557",
@@ -295,7 +295,7 @@
     {
       "id": "554",
       "label": "Otros",
-      "count": 594
+      "count": 597
     },
     {
       "id": "569",
@@ -352,7 +352,7 @@
     {
       "id": "14418",
       "label": "Cerámica RUA",
-      "count": 56
+      "count": 61
     },
     {
       "id": "6900",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 85
+      "count": 88
     },
     {
       "id": "6684",
@@ -741,7 +741,7 @@
     {
       "id": "8425",
       "label": "Cartón",
-      "count": 2321
+      "count": 2322
     },
     {
       "id": "8360",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5381
+      "count": 5403
     },
     {
       "id": "8352",
@@ -776,7 +776,7 @@
     {
       "id": "8355",
       "label": "Cuero (material animal)",
-      "count": 1373
+      "count": 1375
     },
     {
       "id": "8373",
@@ -836,7 +836,7 @@
     {
       "id": "8447",
       "label": "Lana",
-      "count": 685
+      "count": 689
     },
     {
       "id": "8540",
@@ -856,7 +856,7 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6183
+      "count": 6187
     },
     {
       "id": "8353",
@@ -876,17 +876,17 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14522
+      "count": 14523
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5286
+      "count": 5297
     },
     {
       "id": "8334",
       "label": "Pintura al óleo",
-      "count": 3108
+      "count": 3109
     },
     {
       "id": "8387",
@@ -958,7 +958,7 @@
     {
       "id": "12356",
       "label": "Aguafuerte",
-      "count": 630
+      "count": 631
     },
     {
       "id": "12348",
@@ -1038,7 +1038,7 @@
     {
       "id": "12425",
       "label": "Curtido",
-      "count": 250
+      "count": 251
     },
     {
       "id": "12375",
@@ -1178,7 +1178,7 @@
     {
       "id": "12365",
       "label": "Labrado",
-      "count": 84
+      "count": 87
     },
     {
       "id": "12371",
@@ -1323,7 +1323,7 @@
     {
       "id": "12343",
       "label": "Tejido",
-      "count": 1481
+      "count": 1484
     },
     {
       "id": "12429",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 80997
+      "count": 81037
     },
     {
       "id": "stolen",
