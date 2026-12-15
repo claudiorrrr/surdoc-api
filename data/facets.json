@@ -23,7 +23,7 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3678
+      "count": 3681
     },
     {
       "id": "23",
@@ -98,7 +98,7 @@
     {
       "id": "19",
       "label": "Museo Regional de Atacama",
-      "count": 1055
+      "count": 1061
     },
     {
       "id": "21",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21071
+      "count": 21077
     },
     {
       "id": "555",
@@ -250,7 +250,7 @@
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5995
+      "count": 5998
     },
     {
       "id": "558",
@@ -876,7 +876,7 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14523
+      "count": 14524
     },
     {
       "id": "8336",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81037
+      "count": 81046
     },
     {
       "id": "stolen",
