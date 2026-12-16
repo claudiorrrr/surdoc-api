@@ -28,7 +28,7 @@
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3449
+      "count": 3468
     },
     {
       "id": "11",
@@ -108,7 +108,7 @@
     {
       "id": "13",
       "label": "Museo de la Educación Gabriela Mistral",
-      "count": 768
+      "count": 766
     },
     {
       "id": "105",
@@ -245,12 +245,12 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7679
+      "count": 7678
     },
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5998
+      "count": 5997
     },
     {
       "id": "558",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4791
+      "count": 4810
     },
     {
       "id": "557",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 88
+      "count": 107
     },
     {
       "id": "6684",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5403
+      "count": 5422
     },
     {
       "id": "8352",
@@ -861,7 +861,7 @@
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3884
+      "count": 3883
     },
     {
       "id": "8529",
@@ -876,7 +876,7 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14524
+      "count": 14525
     },
     {
       "id": "8336",
@@ -926,7 +926,7 @@
     {
       "id": "8346",
       "label": "Tinta",
-      "count": 6884
+      "count": 6886
     },
     {
       "id": "8351",
@@ -1163,7 +1163,7 @@
     {
       "id": "12363",
       "label": "Impresión (técnica gráfica)",
-      "count": 4523
+      "count": 4525
     },
     {
       "id": "12385",
@@ -1193,7 +1193,7 @@
     {
       "id": "12361",
       "label": "Manuscrito",
-      "count": 2121
+      "count": 2120
     },
     {
       "id": "12393",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81046
+      "count": 81063
     },
     {
       "id": "stolen",
