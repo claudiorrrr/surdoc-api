@@ -8,7 +8,7 @@
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6133
+      "count": 6138
     },
     {
       "id": "9",
@@ -23,12 +23,12 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3681
+      "count": 3682
     },
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3468
+      "count": 3482
     },
     {
       "id": "11",
@@ -235,7 +235,7 @@
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14130
+      "count": 14135
     },
     {
       "id": "567",
@@ -250,7 +250,7 @@
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5997
+      "count": 5998
     },
     {
       "id": "558",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4810
+      "count": 4824
     },
     {
       "id": "557",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 107
+      "count": 121
     },
     {
       "id": "6684",
@@ -736,7 +736,7 @@
     {
       "id": "8343",
       "label": "Bronce",
-      "count": 1829
+      "count": 1830
     },
     {
       "id": "8425",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5422
+      "count": 5437
     },
     {
       "id": "8352",
@@ -776,7 +776,7 @@
     {
       "id": "8355",
       "label": "Cuero (material animal)",
-      "count": 1375
+      "count": 1376
     },
     {
       "id": "8373",
@@ -861,7 +861,7 @@
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3883
+      "count": 3884
     },
     {
       "id": "8529",
@@ -876,7 +876,7 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14525
+      "count": 14542
     },
     {
       "id": "8336",
@@ -891,7 +891,7 @@
     {
       "id": "8387",
       "label": "Plástico",
-      "count": 648
+      "count": 649
     },
     {
       "id": "8337",
@@ -1133,7 +1133,7 @@
     {
       "id": "12465",
       "label": "Fundición",
-      "count": 2380
+      "count": 2381
     },
     {
       "id": "12464",
@@ -1163,7 +1163,7 @@
     {
       "id": "12363",
       "label": "Impresión (técnica gráfica)",
-      "count": 4525
+      "count": 4526
     },
     {
       "id": "12385",
@@ -1248,7 +1248,7 @@
     {
       "id": "12378",
       "label": "Pintura",
-      "count": 1339
+      "count": 1340
     },
     {
       "id": "12414",
@@ -1293,7 +1293,7 @@
     {
       "id": "12353",
       "label": "Serigrafía",
-      "count": 244
+      "count": 245
     },
     {
       "id": "12381",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81063
+      "count": 81083
     },
     {
       "id": "stolen",
