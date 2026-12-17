@@ -3,12 +3,12 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26919
+      "count": 26921
     },
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6138
+      "count": 6139
     },
     {
       "id": "9",
@@ -23,12 +23,12 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3682
+      "count": 3684
     },
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3482
+      "count": 3495
     },
     {
       "id": "11",
@@ -58,7 +58,7 @@
     {
       "id": "7",
       "label": "Museo Regional de La Araucanía de Temuco",
-      "count": 1753
+      "count": 1754
     },
     {
       "id": "14",
@@ -235,7 +235,7 @@
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14135
+      "count": 14136
     },
     {
       "id": "567",
@@ -245,22 +245,22 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7678
+      "count": 7680
     },
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 5998
+      "count": 6000
     },
     {
       "id": "558",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 5277
+      "count": 5278
     },
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4824
+      "count": 4837
     },
     {
       "id": "557",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 121
+      "count": 134
     },
     {
       "id": "6684",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5437
+      "count": 5453
     },
     {
       "id": "8352",
@@ -856,12 +856,12 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6187
+      "count": 6193
     },
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3884
+      "count": 3887
     },
     {
       "id": "8529",
@@ -876,7 +876,7 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14542
+      "count": 14557
     },
     {
       "id": "8336",
@@ -886,7 +886,7 @@
     {
       "id": "8334",
       "label": "Pintura al óleo",
-      "count": 3109
+      "count": 3110
     },
     {
       "id": "8387",
@@ -916,7 +916,7 @@
     {
       "id": "8335",
       "label": "Tela",
-      "count": 4127
+      "count": 4128
     },
     {
       "id": "8449",
@@ -1268,7 +1268,7 @@
     {
       "id": "12360",
       "label": "Policromía",
-      "count": 592
+      "count": 594
     },
     {
       "id": "12453",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81083
+      "count": 81102
     },
     {
       "id": "stolen",
