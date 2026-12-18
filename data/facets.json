@@ -3,12 +3,12 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26921
+      "count": 26925
     },
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6139
+      "count": 6146
     },
     {
       "id": "9",
@@ -23,12 +23,12 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3684
+      "count": 3688
     },
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3495
+      "count": 3496
     },
     {
       "id": "11",
@@ -43,7 +43,7 @@
     {
       "id": "2",
       "label": "Museo Nacional de Historia Natural",
-      "count": 2445
+      "count": 2446
     },
     {
       "id": "26",
@@ -235,7 +235,7 @@
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14136
+      "count": 14143
     },
     {
       "id": "567",
@@ -250,7 +250,7 @@
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 6000
+      "count": 6008
     },
     {
       "id": "558",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4837
+      "count": 4838
     },
     {
       "id": "557",
@@ -270,7 +270,7 @@
     {
       "id": "552",
       "label": "Textil, Vestuario y Adornos",
-      "count": 3169
+      "count": 3170
     },
     {
       "id": "563",
@@ -387,7 +387,7 @@
     {
       "id": "6456",
       "label": "Fábrica de Cerámica de Lota",
-      "count": 364
+      "count": 365
     },
     {
       "id": "6450",
@@ -711,7 +711,7 @@
     {
       "id": "8368",
       "label": "Algodón",
-      "count": 217
+      "count": 218
     },
     {
       "id": "8508",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5453
+      "count": 5454
     },
     {
       "id": "8352",
@@ -781,12 +781,12 @@
     {
       "id": "8373",
       "label": "Esmalte",
-      "count": 593
+      "count": 594
     },
     {
       "id": "8359",
       "label": "Fibra vegetal",
-      "count": 1113
+      "count": 1117
     },
     {
       "id": "8510",
@@ -826,7 +826,7 @@
     {
       "id": "8347",
       "label": "Hueso (material animal orgánico)",
-      "count": 2222
+      "count": 2223
     },
     {
       "id": "8533",
@@ -861,7 +861,7 @@
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3887
+      "count": 3891
     },
     {
       "id": "8529",
@@ -876,7 +876,7 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14557
+      "count": 14584
     },
     {
       "id": "8336",
@@ -906,7 +906,7 @@
     {
       "id": "8426",
       "label": "Seda",
-      "count": 414
+      "count": 415
     },
     {
       "id": "8563",
@@ -958,7 +958,7 @@
     {
       "id": "12356",
       "label": "Aguafuerte",
-      "count": 631
+      "count": 632
     },
     {
       "id": "12348",
@@ -1043,7 +1043,7 @@
     {
       "id": "12375",
       "label": "Dibujo",
-      "count": 2015
+      "count": 2016
     },
     {
       "id": "12449",
@@ -1103,7 +1103,7 @@
     {
       "id": "12477",
       "label": "Esmaltado por inmersión",
-      "count": 239
+      "count": 240
     },
     {
       "id": "12409",
@@ -1218,7 +1218,7 @@
     {
       "id": "12470",
       "label": "Moldeo en barbotina",
-      "count": 603
+      "count": 604
     },
     {
       "id": "12418",
@@ -1243,12 +1243,12 @@
     {
       "id": "12474",
       "label": "Pintado a mano",
-      "count": 760
+      "count": 761
     },
     {
       "id": "12378",
       "label": "Pintura",
-      "count": 1340
+      "count": 1346
     },
     {
       "id": "12414",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81102
+      "count": 81120
     },
     {
       "id": "stolen",
