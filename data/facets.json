@@ -3,12 +3,12 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26925
+      "count": 26931
     },
     {
       "id": "3",
       "label": "Museo Nacional de Bellas Artes",
-      "count": 6146
+      "count": 6149
     },
     {
       "id": "9",
@@ -23,12 +23,12 @@
     {
       "id": "16",
       "label": "Museo Regional de Magallanes",
-      "count": 3688
+      "count": 3691
     },
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3496
+      "count": 3498
     },
     {
       "id": "11",
@@ -68,7 +68,7 @@
     {
       "id": "8",
       "label": "Museo O'Higginiano y de Bellas Artes de Talca",
-      "count": 1661
+      "count": 1663
     },
     {
       "id": "12",
@@ -230,12 +230,12 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21077
+      "count": 21079
     },
     {
       "id": "555",
       "label": "Artes Visuales",
-      "count": 14143
+      "count": 14146
     },
     {
       "id": "567",
@@ -245,12 +245,12 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7680
+      "count": 7684
     },
     {
       "id": "561",
       "label": "Textil, Vestuario y Adornos",
-      "count": 6008
+      "count": 6013
     },
     {
       "id": "558",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4838
+      "count": 4840
     },
     {
       "id": "557",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 134
+      "count": 135
     },
     {
       "id": "6684",
@@ -474,7 +474,7 @@
     {
       "id": "1553",
       "label": "Desconocido/a",
-      "count": 4865
+      "count": 4866
     },
     {
       "id": "12825",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5454
+      "count": 5455
     },
     {
       "id": "8352",
@@ -776,7 +776,7 @@
     {
       "id": "8355",
       "label": "Cuero (material animal)",
-      "count": 1376
+      "count": 1378
     },
     {
       "id": "8373",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14584
+      "count": 14604
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5297
+      "count": 5299
     },
     {
       "id": "8334",
@@ -926,7 +926,7 @@
     {
       "id": "8346",
       "label": "Tinta",
-      "count": 6886
+      "count": 6889
     },
     {
       "id": "8351",
@@ -958,7 +958,7 @@
     {
       "id": "12356",
       "label": "Aguafuerte",
-      "count": 632
+      "count": 634
     },
     {
       "id": "12348",
@@ -1143,7 +1143,7 @@
     {
       "id": "12374",
       "label": "Grabado",
-      "count": 1208
+      "count": 1209
     },
     {
       "id": "12463",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81120
+      "count": 81136
     },
     {
       "id": "stolen",
