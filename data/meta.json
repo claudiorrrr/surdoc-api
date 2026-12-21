@@ -1,10 +1,10 @@
 {
   "source": "https://www.surdoc.cl",
-  "generatedAt": "2026-12-20T11:49:33.254Z",
+  "generatedAt": "2026-12-21T14:33:29.682Z",
   "total": 81303,
-  "indexed": 81755,
+  "indexed": 81813,
   "coverage": 100.6,
-  "detailFetched": 94,
+  "detailFetched": 58,
   "notPublic": 0,
   "institutions": 45
 }
