@@ -28,7 +28,7 @@
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3498
+      "count": 3501
     },
     {
       "id": "11",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4840
+      "count": 4843
     },
     {
       "id": "557",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5455
+      "count": 5459
     },
     {
       "id": "8352",
@@ -776,7 +776,7 @@
     {
       "id": "8355",
       "label": "Cuero (material animal)",
-      "count": 1378
+      "count": 1379
     },
     {
       "id": "8373",
@@ -836,7 +836,7 @@
     {
       "id": "8447",
       "label": "Lana",
-      "count": 689
+      "count": 691
     },
     {
       "id": "8540",
@@ -856,12 +856,12 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6193
+      "count": 6199
     },
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3891
+      "count": 3901
     },
     {
       "id": "8529",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14609
+      "count": 14626
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5299
+      "count": 5300
     },
     {
       "id": "8334",
@@ -891,7 +891,7 @@
     {
       "id": "8387",
       "label": "Plástico",
-      "count": 649
+      "count": 650
     },
     {
       "id": "8337",
@@ -1078,7 +1078,7 @@
     {
       "id": "12460",
       "label": "Enlozado",
-      "count": 59
+      "count": 61
     },
     {
       "id": "12369",
@@ -1323,7 +1323,7 @@
     {
       "id": "12343",
       "label": "Tejido",
-      "count": 1484
+      "count": 1485
     },
     {
       "id": "12429",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81136
+      "count": 81139
     },
     {
       "id": "stolen",
