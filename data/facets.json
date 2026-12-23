@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26931
+      "count": 26942
     },
     {
       "id": "3",
@@ -28,7 +28,7 @@
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3501
+      "count": 3515
     },
     {
       "id": "11",
@@ -98,7 +98,7 @@
     {
       "id": "19",
       "label": "Museo Regional de Atacama",
-      "count": 1061
+      "count": 1067
     },
     {
       "id": "21",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21079
+      "count": 21085
     },
     {
       "id": "555",
@@ -245,7 +245,7 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7684
+      "count": 7695
     },
     {
       "id": "561",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4843
+      "count": 4857
     },
     {
       "id": "557",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5459
+      "count": 5472
     },
     {
       "id": "8352",
@@ -836,7 +836,7 @@
     {
       "id": "8447",
       "label": "Lana",
-      "count": 691
+      "count": 692
     },
     {
       "id": "8540",
@@ -856,7 +856,7 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6199
+      "count": 6207
     },
     {
       "id": "8353",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14626
+      "count": 14656
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5300
+      "count": 5302
     },
     {
       "id": "8334",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81139
+      "count": 81170
     },
     {
       "id": "stolen",
