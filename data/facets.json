@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26948
+      "count": 26999
     },
     {
       "id": "3",
@@ -28,7 +28,7 @@
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3526
+      "count": 3535
     },
     {
       "id": "11",
@@ -245,7 +245,7 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7702
+      "count": 7753
     },
     {
       "id": "561",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4868
+      "count": 4877
     },
     {
       "id": "557",
@@ -427,7 +427,7 @@
     {
       "id": "6899",
       "label": "Thomas",
-      "count": 54
+      "count": 55
     },
     {
       "id": "6875",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5484
+      "count": 5526
     },
     {
       "id": "8352",
@@ -776,7 +776,7 @@
     {
       "id": "8355",
       "label": "Cuero (material animal)",
-      "count": 1379
+      "count": 1382
     },
     {
       "id": "8373",
@@ -806,7 +806,7 @@
     {
       "id": "8338",
       "label": "Greda",
-      "count": 878
+      "count": 877
     },
     {
       "id": "8354",
@@ -836,7 +836,7 @@
     {
       "id": "8447",
       "label": "Lana",
-      "count": 692
+      "count": 693
     },
     {
       "id": "8540",
@@ -856,12 +856,12 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6208
+      "count": 6211
     },
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3901
+      "count": 3904
     },
     {
       "id": "8529",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14676
+      "count": 14677
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5302
+      "count": 5307
     },
     {
       "id": "8334",
@@ -1485,7 +1485,7 @@
     {
       "id": "6387",
       "label": "Mapuche",
-      "count": 1046
+      "count": 1045
     },
     {
       "id": "6393",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81187
+      "count": 81247
     },
     {
       "id": "stolen",
