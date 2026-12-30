@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 26999
+      "count": 27080
     },
     {
       "id": "3",
@@ -28,7 +28,7 @@
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3535
+      "count": 3559
     },
     {
       "id": "11",
@@ -245,7 +245,7 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7753
+      "count": 7834
     },
     {
       "id": "561",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4877
+      "count": 4901
     },
     {
       "id": "557",
@@ -392,7 +392,7 @@
     {
       "id": "6450",
       "label": "Fanaloza",
-      "count": 135
+      "count": 144
     },
     {
       "id": "6684",
@@ -427,7 +427,7 @@
     {
       "id": "6899",
       "label": "Thomas",
-      "count": 55
+      "count": 57
     },
     {
       "id": "6875",
@@ -721,7 +721,7 @@
     {
       "id": "8342",
       "label": "Arcilla",
-      "count": 1690
+      "count": 1688
     },
     {
       "id": "8416",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5526
+      "count": 5552
     },
     {
       "id": "8352",
@@ -806,7 +806,7 @@
     {
       "id": "8338",
       "label": "Greda",
-      "count": 877
+      "count": 879
     },
     {
       "id": "8354",
@@ -861,7 +861,7 @@
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3904
+      "count": 3910
     },
     {
       "id": "8529",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14677
+      "count": 14680
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5307
+      "count": 5312
     },
     {
       "id": "8334",
@@ -1360,7 +1360,7 @@
     {
       "id": "14425",
       "label": "Arica",
-      "count": 147
+      "count": 148
     },
     {
       "id": "6378",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81247
+      "count": 81352
     },
     {
       "id": "stolen",
