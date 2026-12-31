@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 27080
+      "count": 27125
     },
     {
       "id": "3",
@@ -18,7 +18,7 @@
     {
       "id": "5",
       "label": "Museo Historia Natural de Valparaíso",
-      "count": 4224
+      "count": 4221
     },
     {
       "id": "16",
@@ -28,7 +28,7 @@
     {
       "id": "23",
       "label": "Museo de Artes Decorativas",
-      "count": 3559
+      "count": 3560
     },
     {
       "id": "11",
@@ -83,7 +83,7 @@
     {
       "id": "24",
       "label": "Museo de Antofagasta",
-      "count": 1491
+      "count": 1481
     },
     {
       "id": "30",
@@ -230,7 +230,7 @@
     {
       "id": "551",
       "label": "Utensilios, Herramientas y Equipos",
-      "count": 21085
+      "count": 21082
     },
     {
       "id": "555",
@@ -245,7 +245,7 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7834
+      "count": 7879
     },
     {
       "id": "561",
@@ -260,7 +260,7 @@
     {
       "id": "556",
       "label": "Artes Decorativas",
-      "count": 4901
+      "count": 4902
     },
     {
       "id": "557",
@@ -275,7 +275,7 @@
     {
       "id": "563",
       "label": "Armas y Armamentos",
-      "count": 1426
+      "count": 1416
     },
     {
       "id": "559",
@@ -691,7 +691,7 @@
     {
       "id": "8345",
       "label": "Acero",
-      "count": 831
+      "count": 822
     },
     {
       "id": "8386",
@@ -736,7 +736,7 @@
     {
       "id": "8343",
       "label": "Bronce",
-      "count": 1830
+      "count": 1824
     },
     {
       "id": "8425",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5552
+      "count": 5557
     },
     {
       "id": "8352",
@@ -761,7 +761,7 @@
     {
       "id": "8370",
       "label": "Concha",
-      "count": 506
+      "count": 504
     },
     {
       "id": "8532",
@@ -776,7 +776,7 @@
     {
       "id": "8355",
       "label": "Cuero (material animal)",
-      "count": 1382
+      "count": 1381
     },
     {
       "id": "8373",
@@ -856,12 +856,12 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6211
+      "count": 6206
     },
     {
       "id": "8353",
       "label": "Metal",
-      "count": 3910
+      "count": 3920
     },
     {
       "id": "8529",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14680
+      "count": 14709
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5312
+      "count": 5315
     },
     {
       "id": "8334",
@@ -931,7 +931,7 @@
     {
       "id": "8351",
       "label": "Vidrio",
-      "count": 1693
+      "count": 1694
     },
     {
       "id": "8340",
@@ -1278,7 +1278,7 @@
     {
       "id": "12350",
       "label": "Pulido",
-      "count": 3173
+      "count": 3170
     },
     {
       "id": "12388",
@@ -1308,7 +1308,7 @@
     {
       "id": "12420",
       "label": "Tallado",
-      "count": 8379
+      "count": 8376
     },
     {
       "id": "12383",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81352
+      "count": 81385
     },
     {
       "id": "stolen",
