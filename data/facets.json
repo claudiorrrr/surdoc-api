@@ -3,7 +3,7 @@
     {
       "id": "4",
       "label": "Museo Histórico Nacional",
-      "count": 27125
+      "count": 27200
     },
     {
       "id": "3",
@@ -245,7 +245,7 @@
     {
       "id": "560",
       "label": "Numismática, Filatelia y Objetos conmemorativos",
-      "count": 7879
+      "count": 7954
     },
     {
       "id": "561",
@@ -751,7 +751,7 @@
     {
       "id": "8349",
       "label": "Cerámica",
-      "count": 5557
+      "count": 5561
     },
     {
       "id": "8352",
@@ -776,7 +776,7 @@
     {
       "id": "8355",
       "label": "Cuero (material animal)",
-      "count": 1381
+      "count": 1384
     },
     {
       "id": "8373",
@@ -786,7 +786,7 @@
     {
       "id": "8359",
       "label": "Fibra vegetal",
-      "count": 1120
+      "count": 1121
     },
     {
       "id": "8510",
@@ -856,7 +856,7 @@
     {
       "id": "8344",
       "label": "Madera",
-      "count": 6206
+      "count": 6210
     },
     {
       "id": "8353",
@@ -876,12 +876,12 @@
     {
       "id": "8339",
       "label": "Papel",
-      "count": 14709
+      "count": 14712
     },
     {
       "id": "8336",
       "label": "Piedra",
-      "count": 5315
+      "count": 5331
     },
     {
       "id": "8334",
@@ -1497,7 +1497,7 @@
     {
       "id": "exist",
       "label": "Existente",
-      "count": 81385
+      "count": 81460
     },
     {
       "id": "stolen",
